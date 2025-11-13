@@ -1,6 +1,6 @@
 # Narzędzie PyDoc
 
-link : [PyDoc](https://docs.python.org/3/library/pydoc.html)
+link : [https://docs.python.org/3/library/pydoc.html](https://docs.python.org/3/library/pydoc.html)
 
 ### Instalacja
 
