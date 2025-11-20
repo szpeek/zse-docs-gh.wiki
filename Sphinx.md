@@ -19,3 +19,5 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 `sphinx-build -b html katalogKlas mojaDokumentacja`
 
 ### Wynik
+
+
