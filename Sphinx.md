@@ -20,4 +20,5 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 
 ### Wynik
 
+<img width="657" height="221" alt="obraz" src="https://github.com/user-attachments/assets/fb60a388-b197-40f0-b514-04858039e4c0" />
 
